@@ -1,0 +1,4 @@
+python-telegram-bot==20.7
+gspread==6.0.2
+google-auth==2.28.2
+python-dotenv==1.0.0
