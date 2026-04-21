@@ -1,0 +1,14 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "CLAUDE_PLUGIN_ROOT=1 /home/user/bestbot/.claude/hooks/run-hook.cmd session-start"
+          }
+        ]
+      }
+    ]
+  }
+}
